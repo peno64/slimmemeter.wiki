@@ -59,3 +59,5 @@ Note that sometimes, building the firmware also refreshes the files under .espho
 So I created a batch file which automates the replacement in fields.h
 After doing a first build of the firmware, I run the batch file and then build the firmware again and then it is kept.
 The batch file is called fix.bat and can be found [here](https://github.com/peno64/slimmemeter)
+
+Btw, I am using energy_delivered_lux which would be good for any country except Luxembourg but even that is not a big issue. People living there can use gas_delivered_be instead.
