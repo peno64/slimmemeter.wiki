@@ -1,5 +1,5 @@
 Unfortunately slimmelezer does not show the water consumed send by the water meter.
-This is probably because slimmemeter is developed in the Netherlands and they don't have a digital water meter and aparantly there are no plans for it in the near future. However in Belgium we do have it and the data is send by the digital meter to slimmelezer but it does not show it.
+This is probably because slimmemeter is developed in the Netherlands and they don't have a digital water meter and aparantly there are no plans for it in the near future. However in Belgium we do have it and the data is send by the digital meter to slimmelezer but it does not show it. This is confirmed by looking at the raw data that the digital meter is sending. [See](https://github.com/peno64/slimmemeter/wiki/Reading-the-raw-data-of-the-digital-meter) 
 
 During the process of creating new firmware ([See](https://github.com/peno64/slimmemeter/wiki/Create-new-firmware)), the ESP code is put on your computer.
 It's in .esphome\build\slimmelezer\.piolibdeps\slimmelezer\Dsmr\src\dsmr next to your yaml configuration file.)
