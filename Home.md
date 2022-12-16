@@ -1,5 +1,7 @@
 Welcome to the slimmemeter wiki!
 
+Why slimmemeter. Well the digital meters are sometimes also called smart meters or slimme meter in Dutch and the module to read the data from it is called slimme lezer (smart reader), so I descided to call this slimmemeter...
+
 Since a week I have 3 digital meters from Fluvius (Belgium): Electricity, gas and water.
 
 As a computer geek and developer I really wanted to see this information in homeassistant which I already used for several other things.
