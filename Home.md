@@ -18,4 +18,13 @@ So this repo not only contains a couple of files to do the job, it is especially
 
 As already stated, I am from Belgium, so this is focused on the Belgium smart meter and especially the changes I had to do to make the water readout possible are only for Belgium, but I am sure there will be also alot of usefull information for people from other countries also to start with it.
 
-So this is work in progress at the moment.
+Here some printscreens of the end result in homeassistant:
+
+![image](https://user-images.githubusercontent.com/32430988/208145167-b8bf7b9d-37e8-4a2e-a3fa-cd94efa06059.png)
+
+![image](https://user-images.githubusercontent.com/32430988/208145581-ed5e7a10-386b-4065-8bac-2f061782d91d.png)
+
+![image](https://user-images.githubusercontent.com/32430988/208145667-e0102704-ec3b-4f20-a5e8-c9ed780cefc0.png)
+
+
+This is still work in progress at the moment.
