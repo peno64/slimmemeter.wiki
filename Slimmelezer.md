@@ -42,6 +42,8 @@ Click on 1 device and you get something like this:
 
 Note also the VISIT link. If you click on it you go to the IP adres of the slimmelezer itself. It has a small buildin webserver also showing you quite some information:
 
-![image](https://user-images.githubusercontent.com/32430988/208150393-75836d96-99bf-4241-8c01-eb9289c228c5.png)
+![image](https://user-images.githubusercontent.com/32430988/208150748-df470e13-b696-4218-83f8-e468866560a7.png)
+
+Note that above printscreen is not what you initially will see. This is the end result. For example Water Consumed is not there initially.
 
 See also https://www.home-assistant.io/integrations/dsmr/ for an explanation by home assistant.
