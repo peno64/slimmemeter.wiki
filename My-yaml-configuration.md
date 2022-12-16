@@ -4,6 +4,7 @@ Note that next to this yaml file another yaml file is needed: secrets.yaml
 Its content looks like the following:
 
 wifi_ssid: "your wifi ssd"
+
 wifi_password: "your wifi password"
 
 
