@@ -44,6 +44,20 @@ Note also the VISIT link. If you click on it you go to the IP adres of the slimm
 
 ![image](https://user-images.githubusercontent.com/32430988/208150748-df470e13-b696-4218-83f8-e468866560a7.png)
 
+Left shows the last results that were received, right shows a continuesly updating pane with the data that is received. Note that this is not the raw data received from the meter. It's nicely formatted and it shows only the data slimmemeter listens to.
+
 Note that above printscreen is not what you initially will see. This is the end result. For example Water Consumed is not there initially.
 
 See also https://www.home-assistant.io/integrations/dsmr/ for an explanation by home assistant.
+
+I was missing two (I thaught) things here. My gas meter usage and water usage. Electricity was all fine.
+
+First the gas meter usage...
+
+It must be me but I was really confused here.
+
+It showed two gas meter values:
+
+Gas Consumed and Gas Consumed Belgium. For Gas Consumed it showed NA (Not Available) and for Gas Consumed Belgium it did show a value.
+
+My interpretation of this was that my Gas Consumed value could for some reason not be read from the meter and that Gas Consumed Belgium was the (average) gas consumption in Belgium... I had for almost a week this tunnel vision.
