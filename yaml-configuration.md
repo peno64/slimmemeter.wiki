@@ -7,4 +7,4 @@ The official slimmemeter configuration can be found [here](https://www.zuidwijk.
 
 Other example configurations can be found [here](https://github.com/zuidwijk/dsmr)
 
-My own configuration can be found  [here](https://github.com/zuidwijk/dsmr)
+My own configuration can be found  [here](https://github.com/peno64/slimmemeter/blob/main/slimmelezer.yaml)
