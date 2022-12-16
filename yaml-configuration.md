@@ -1,31 +1,10 @@
 As already stated before, slimmemeter uses [ESPHome](https://esphome.io/) to read the data from the digital meter.
 ESPHome has an integration with many components and the configuration is done via a yaml configuration file.
-For slimmemeter it is described [here](https://gathering.tweakers.net/forum/list_message/73659708#73659708) how to apply such a configuration file.
-The page is in Dutch so here is the short description:
 
-1) [Install Python and the commandline interface of ESPHome](https://esphome.io/guides/installing_esphome.html).
-2) Create or download and modify if needed a yaml configuration file. I give some examples further on.
-3) Execute the esphome-commandline to create new firmware: esphome compile "[path]\config.yaml".
-
-The new firmware is now under a subfolder starting from the yaml file: .esphome\build\slimmelezer\.pioenvs\slimmelezer
-It is called firmware.bin
-
-There are several ways to upload this new firmware to the slimmelezer. I explain 2 ways.
-
-### Upload via the browser
-- Go via the browser to http://slimmelezer.local/ (doesn't always work) or to the ip adres of slimmemeter. The ip adres can be found in homeassistant. 
-- Upload under "OTA Update" the compiled firmware.
-- Click on update and wait a bit. The ESP should restart now with this new configuration.
-
-It happened to me several times that I got timeouts when trying to update via the browser and I could not update it anymore. In this case the second way is a way out.
-
-### Upload via USB
-This way is described [here](https://www.zuidwijk.com/how-to-flash-the-slimmelezer-by-usb/)
-You do this on your computer where you have connected the slimmemeter via the usb port of slimmelezer to an usb port of your computer. Note that you first have to install a driver and then via device manager you can find out on which port you can access it.
+[This](https://esphome.io/components/sensor/dsmr.html) page gives an explanation of the possible content of this configuration file.
 
 The official slimmemeter configuration can be found [here](https://www.zuidwijk.com/slimmelezer-configuration/)
+
 Other example configurations can be found [here](https://github.com/zuidwijk/dsmr)
 
 My own configuration can be found  [here](https://github.com/zuidwijk/dsmr)
-
-
