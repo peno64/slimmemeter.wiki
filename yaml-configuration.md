@@ -1,0 +1,1 @@
+As already stated before, slimmemeter uses ESPHome to read the data from the digital meter.
