@@ -1,1 +1,1 @@
-As already stated before, slimmemeter uses ESPHome to read the data from the digital meter.
+As already stated before, slimmemeter uses [ESPHome](https://esphome.io/) to read the data from the digital meter.
