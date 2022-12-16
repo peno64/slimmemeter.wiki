@@ -2,6 +2,8 @@
 
 [SlimmeLezer](https://github.com/peno64/slimmemeter/wiki/Slimmelezer)
 
+[Create new firmware](https://github.com/peno64/slimmemeter/wiki/Create-new-firmware)
+
 [yaml configuration](https://github.com/peno64/slimmemeter/wiki/yaml-configuration)
 
 [Reading the raw data of the digital meter](https://github.com/peno64/slimmemeter/wiki/Reading-the-raw-data-of-the-digital-meter)
