@@ -8,4 +8,4 @@ wifi_ssid: "your wifi ssd"
 wifi_password: "your wifi password"
 
 
-Replace your wifi ssd and your wifi password with your actual wifi name and password and keep the quotes.
+Replace your wifi sid and your wifi password with your actual wifi name and password and keep the quotes.
