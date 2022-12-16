@@ -8,7 +8,7 @@ The page is in Dutch so here is the short description in English:
 
 1) [Install Python and the commandline interface of ESPHome](https://esphome.io/guides/installing_esphome.html).
 2) Create or download and modify if needed a yaml configuration file. I give some examples further on.
-3) Execute the esphome-commandline to create new firmware: esphome compile "[path]\config.yaml".
+3) Execute the esphome-commandline to create new firmware: esphome compile "[path]\config.yaml". The command is in a batch file build.bat which can be found [here](https://github.com/peno64/slimmemeter)
 
 The new firmware is now under a subfolder starting from the yaml file: .esphome\build\slimmelezer\.pioenvs\slimmelezer
 It is called firmware.bin
@@ -24,4 +24,4 @@ It happened to me several times that I got timeouts when trying to update via th
 
 ### Upload via USB
 This way is described [here](https://www.zuidwijk.com/how-to-flash-the-slimmelezer-by-usb/)
-You do this on your computer where you have connected the slimmemeter via the usb port of slimmelezer to an usb port of your computer. Note that you first have to install a driver and then via device manager you can find out on which port you can access it.
+You do this on your computer where you have connected the slimmemeter via the usb port of slimmelezer to an usb port of your computer. Note that you first have to install a driver and then via device manager you can find out on which port you can access it. The command is in a batch file upload.bat which can be found [here](https://github.com/peno64/slimmemeter)
