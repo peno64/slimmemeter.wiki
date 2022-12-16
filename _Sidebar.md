@@ -1,4 +1,4 @@
-[Introduction](https://github.com/peno64/slimmemeter/wiki/Introduction)
+[Home](https://github.com/peno64/slimmemeter/wiki/)
 
 [SlimmeLezer](https://github.com/peno64/slimmemeter/wiki/Slimmelezer)
 
