@@ -16,7 +16,7 @@ It is called firmware.bin
 There are several ways to upload this new firmware to the slimmelezer. I explain 2.
 
 ### Upload via the browser
-- Go via the browser to http://slimmelezer.local/ (doesn't always work) or to the ip adres of slimmemeter. The ip adres can be found in homeassistant. 
+- Go via the browser to http://slimmelezer.local/ (doesn't always work) or to the ip address of slimmemeter. The ip address can be found in homeassistant. 
 - Upload under "OTA Update" the compiled firmware.
 - Click on update and wait a bit. The ESP should restart now with this new configuration.
 
