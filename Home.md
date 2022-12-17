@@ -8,6 +8,7 @@ As a computer geek and developer, I really wanted to see this information in hom
 
 After doing some research how to do this I chose to use the slimmelezer from https://www.zuidwijk.com/product/slimmelezer-plus/
 It reads the data from the digital meters (ie it reads it from the electricity meter but the gas and water meter sends their info to the electricity meter so via this one connection all data can be read) and the slimmemeter which is connected to the P1 connector of the digital meter reads this data and sends it via wifi over my intranet to homeassistant.
+Note that in Belgium, the digital meter does not send it's data by default. This must enabled on the fluvius website.
 
 I had several emotional states with this adventure. Starting very fast with YES, it works, then with o wait, what about gas usage, it's saying NA (not available) then with water usage, hé it's totally not there... 
 Reading all pages from https://www.zuidwijk.com/product/slimmelezer-plus/ and a lot of comments written there to solve this, not understanding how you must use that configuration yaml file, trying stuff, thinking at a certain point that I broke the slimmemeter to hé wait, it can be done like this and oh wait that is how it works, until I got the AHA moment, it all works!
