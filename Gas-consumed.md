@@ -11,4 +11,4 @@ dsmr:
 
 In above example bus 2 is used.
 
-Note, for Belgium, when I tried this that I got the water consumption value when using bus 2. This because the water meter is on bus 2.
+Note, for Belgium, when I tried this that I got the water consumption value when using bus 2. This because the water meter is on bus 2 in my installation.
