@@ -10,7 +10,7 @@
 
 [Water Consumed](https://github.com/peno64/slimmemeter/wiki/Water-consumed)
 
-[Buffer size](https://github.com/peno64/slimmemeter/wiki/Buffer-size)
+[Buffer size and telegram length](https://github.com/peno64/slimmemeter/wiki/Buffer-size-and-telegram-length)
 
 [My yaml configuration](https://github.com/peno64/slimmemeter/wiki/My-yaml-configuration)
 
