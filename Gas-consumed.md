@@ -1,1 +1,2 @@
--
+In the yaml config file there are 2 configurations for gas: gas_delivered and gas_delivered_be
+They are both in the default configuration. gas_delivered_be must be used in belgium to display the gas consumed value. In all other countries gas_delivered returns the gas consumed value. This is because Belgium meters return the gas information a bit differently from the other world
