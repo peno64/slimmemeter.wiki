@@ -10,6 +10,8 @@
 
 [Water Consumed](https://github.com/peno64/slimmemeter/wiki/Water-consumed)
 
+[Buffer size](https://github.com/peno64/slimmemeter/wiki/Buffer-size)
+
 [My yaml configuration](https://github.com/peno64/slimmemeter/wiki/My-yaml-configuration)
 
 [Reading the raw data of the digital meter](https://github.com/peno64/slimmemeter/wiki/Reading-the-raw-data-of-the-digital-meter)
