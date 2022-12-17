@@ -6,6 +6,8 @@
 
 [yaml configuration](https://github.com/peno64/slimmemeter/wiki/yaml-configuration)
 
+[Gas Consumed](https://github.com/peno64/slimmemeter/wiki/Gas-consumed)
+
 [Water Consumed](https://github.com/peno64/slimmemeter/wiki/Water-consumed)
 
 [My yaml configuration](https://github.com/peno64/slimmemeter/wiki/My-yaml-configuration)
