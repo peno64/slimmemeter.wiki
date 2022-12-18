@@ -40,9 +40,6 @@ Click on 1 device and you get something like this:
 
 ![image](https://user-images.githubusercontent.com/32430988/208322536-fa1b0d82-cf74-4b69-a30d-92f323493de3.png)
 
-
-![image](https://user-images.githubusercontent.com/32430988/208150008-a0af0dea-e1e2-4adb-b286-83e3c796eb0a.png)
-
 Note also the VISIT link. If you click on it you go to the IP address of the slimmelezer itself. It has a small buildin webserver also showing you quite some information:
 
 ![image](https://user-images.githubusercontent.com/32430988/208322394-ba2b90ae-f11c-4ee1-8bb4-da2837d8d2e6.png)
