@@ -3,10 +3,9 @@ The default size for both is 1500.
 
 On several places you can read that it would be better to increase this size to at least 1700. This can be done in the yaml configuration file and this on 2 places:
 
-uart:
->  rx_buffer_size: 1700
-
-dsmr:
->  max_telegram_length: 1700
+uart:<br>
+&nbsp;&nbsp;rx_buffer_size: 1700<br>
+dsmr:<br>
+&nbsp;&nbsp;max_telegram_length: 1700
 
 So the first is setting a new buffer size and the second one setting the telegram length.
