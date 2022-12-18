@@ -43,13 +43,10 @@ Since I never going to use this energy_delivered_lux entry I changed it  to:
 So the definition for water_delivered I take over in energy_delivered_lux and then in the yaml configuration file I add the following:
 
 
-energy_delivered_lux:`
-
-> name: "Water Consumed"`
-
-> unit_of_measurement: "m³"`
-
-> state_class: total_increasing`
+energy_delivered_lux:<br>
+&nbsp;name: "Water Consumed"<br>
+&nbsp;unit_of_measurement: "m³"<br>
+&nbsp;state_class: total_increasing<br>
 
 [See](https://github.com/peno64/slimmemeter/blob/main/slimmelezer.yaml) for the complete yaml configuration file I use.
 
