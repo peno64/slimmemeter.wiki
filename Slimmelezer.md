@@ -42,7 +42,7 @@ Click on 1 device and you get something like this:
 
 Note also the VISIT link. If you click on it you go to the IP address of the slimmelezer itself. It has a small buildin webserver also showing you quite some information:
 
-![image](https://user-images.githubusercontent.com/32430988/208150748-df470e13-b696-4218-83f8-e468866560a7.png)
+![image](https://user-images.githubusercontent.com/32430988/208322394-ba2b90ae-f11c-4ee1-8bb4-da2837d8d2e6.png)
 
 Left shows the last results that were received, right shows a continuously updating pane with the data that is received. Note that this is not the raw data received from the meter. It's nicely formatted and it shows only the data slimmemeter listens to.
 
