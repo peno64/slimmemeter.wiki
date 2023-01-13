@@ -26,9 +26,9 @@ sensor:<br>
 &nbsp;&nbsp;&nbsp;&nbsp;accuracy_decimals: 3<br>
 &nbsp;&nbsp;&nbsp;&nbsp;state_class: total_increasing<br>
 &nbsp;&nbsp;&nbsp;&nbsp;device_class: "energy"<br>
-&nbsp;&nbsp;&nbsp;&nbsp;lambda: |-<br>
 &#35;&nbsp;&nbsp;&nbsp;&nbsp;The conversion factor from m3 to kWh depends on many factors.<br>
 &#35;&nbsp;&nbsp;&nbsp;&nbsp;Check your (year) bill. It should show the usage in m3 and then also in kWh. Divide the two and you should get the factor which will be a year average value.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;lambda: |-<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;return id(gas_delivered_belgium).state * 11.78;<br>
 
 As the comment says, the factor 11.78 can vary.
