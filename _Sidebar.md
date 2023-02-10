@@ -8,6 +8,8 @@
 
 [Electricity Tariff](https://github.com/peno64/slimmemeter/wiki/Electricity-Tariff)
 
+[Electricity Peak Current Month](https://github.com/peno64/slimmemeter/wiki/Electricity-Peak-Current-Month)
+
 [Gas Consumed](https://github.com/peno64/slimmemeter/wiki/Gas-consumed)
 
 [Water Consumed](https://github.com/peno64/slimmemeter/wiki/Water-consumed)
