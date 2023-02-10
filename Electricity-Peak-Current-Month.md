@@ -24,11 +24,13 @@ Now I live in Belgium and I have no plans at all to move to Luxemburg so what I 
 In fields.h there is:
 
 `    /* Meter Reading electricity delivered by client (Special for Lux) in 0,001 kWh */`
+
 `    DEFINE_FIELD(energy_returned_lux, FixedValue, ObisId(1, 0, 2, 8, 0), FixedField, units::kWh, units::Wh);`
 
 I replaced it with:
 
 `    /* Electricity Peak Current Month in kW */`
+
 `    DEFINE_FIELD(energy_returned_lux, TimestampedFixedValue, ObisId(1, 0, 1, 6, 0), TimestampedFixedField, units::kW, units::W);`
 
 then in the yaml configuration file I add the following:
