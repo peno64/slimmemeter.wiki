@@ -51,7 +51,7 @@ So the definition for water_delivered I take over in energy_delivered_lux and th
 
 Generate the firmware and upload it ([See](https://github.com/peno64/slimmemeter/wiki/Create-new-firmware)) and bang, there it is! Unbelievable, but true.
 
-Note that sometimes, building the firmware also refreshes the files under .esphome\build\slimmelezer\.piolibdeps\slimmelezer\Dsmr\src\dsmr and then thte change in fields.h is lost.
+Note that sometimes, building the firmware also refreshes the files under .esphome\build\slimmelezer\.piolibdeps\slimmelezer\Dsmr\src\dsmr and then the change in fields.h is lost.
 So I created a batch file which automates the replacement in fields.h
 After doing a first build of the firmware, I run the batch file and then build the firmware again and then it is kept.
 The batch file is called fix.bat and can be found [here](https://github.com/peno64/slimmemeter)
