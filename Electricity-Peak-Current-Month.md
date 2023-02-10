@@ -1,5 +1,5 @@
 In Belgium, electricity cost is dependent of your peak usage over a period of 15 minutes per month.
-The smart meter also return that information but unfortunately, slimmemeter doesn't implement it.
+The digital meter also return that information but unfortunately, slimmemeter doesn't implement it.
 This is confirmed by looking at the raw data that the digital meter is sending. [See](https://github.com/peno64/slimmemeter/wiki/Reading-the-raw-data-of-the-digital-meter) 
 
 Via following hack, this information can also be returned.
