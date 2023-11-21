@@ -7,6 +7,8 @@ For slimmemeter it is described [here](https://gathering.tweakers.net/forum/list
 The page is in Dutch so here is the short description in English:
 
 1) [Install Python and the commandline interface of ESPHome](https://esphome.io/guides/installing_esphome.html).
+* pip3 install wheel
+* pip3 install esphome
 2) Create or download and modify if needed a yaml configuration file. I give some examples further on.
 3) Execute the esphome-commandline to create new firmware: esphome compile "[path]\config.yaml". The command is in a batch file build.bat which can be found [here](https://github.com/peno64/slimmemeter)
 
