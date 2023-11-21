@@ -9,6 +9,14 @@ The page is in Dutch so here is the short description in English:
 1) [Install Python and the commandline interface of ESPHome](https://esphome.io/guides/installing_esphome.html).
 * pip3 install wheel
 * pip3 install esphome
+
+To check which version is installed:
+* esphome version
+
+To update ESPHome:
+* pip3 install --upgrade wheel
+* pip3 install --upgrade esphome
+
 2) Create or download and modify if needed a yaml configuration file. I give some examples further on.
 3) Execute the esphome-commandline to create new firmware: esphome compile "[path]\config.yaml". The command is in a batch file build.bat which can be found [here](https://github.com/peno64/slimmemeter)
 
