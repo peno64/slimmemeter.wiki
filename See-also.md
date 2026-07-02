@@ -1,1 +1,1 @@
-[text](url)https://github.com/esphome/issues/issues/3933#issuecomment-4863361309
+https://github.com/esphome/issues/issues/3933
